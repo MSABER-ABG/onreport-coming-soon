@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>OnReport — Coming Soon</title>
-<meta name="description" content="OnReport, the world's first Living Report platform, is launching soon. Research less. Discover more.">
+<meta name="description" content="OnReport: living knowledge for research, built to stay current. Launching soon.">
 <link rel="icon" type="image/svg+xml" href="mark.svg">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#FFFFFF">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="OnReport">
 <meta property="og:title" content="OnReport — Coming Soon">
-<meta property="og:description" content="The world's first Living Report platform is launching soon. Research less. Discover more.">
+<meta property="og:description" content="Living knowledge for research, built to stay current. Launching soon.">
 <meta property="og:image" content="og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -29,8 +29,10 @@ a{color:inherit;text-decoration:none}
 .bg{position:fixed;inset:0;z-index:0;pointer-events:none;
   background:radial-gradient(60% 55% at 85% 20%,rgba(139,61,240,.14),transparent 70%),radial-gradient(50% 50% at 10% 85%,rgba(47,107,255,.13),transparent 70%),radial-gradient(35% 35% at 70% 95%,rgba(255,61,127,.10),transparent 70%)}
 .wrap{position:relative;z-index:1;min-height:100%;display:flex;flex-direction:column;max-width:1200px;margin:0 auto;padding:0 28px}
-header{padding:28px 0}
+header{padding:28px 0;display:flex;align-items:center;gap:18px}
 header img{height:44px;display:block}
+.vbar{width:1.5px;height:30px;background:#C9CFDA;display:block}
+.prod{font-size:21px;font-weight:600;color:#3B4660;letter-spacing:-.005em}
 main{flex:1;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:40px;padding:20px 0 40px}
 .chip{display:inline-flex;align-items:center;gap:9px;padding:7px 16px 7px 12px;border-radius:999px;background:#fff;border:1px solid transparent;
   background:linear-gradient(#fff,#fff) padding-box,var(--grad) border-box;font-size:13px;font-weight:700;color:var(--n);letter-spacing:.04em;text-transform:uppercase}
@@ -56,19 +58,19 @@ h1 span{display:block;background:linear-gradient(90deg,#0A3C92,#2F6BFF 45%,#8B3D
 footer{padding:22px 0 28px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px;color:#8A92A3}
 .in{animation:in .9s cubic-bezier(.22,1,.36,1) both}.d1{animation-delay:.1s}.d2{animation-delay:.2s}.d3{animation-delay:.3s}.d4{animation-delay:.4s}
 @keyframes in{from{opacity:0;transform:translateY(18px)}}
-@media(max-width:860px){main{grid-template-columns:1fr;text-align:center;gap:10px}.sub{margin:0 auto}.soon,.links{justify-content:center}.art{order:-1}.art img{width:min(70%,280px)}header{text-align:center}header img{margin:0 auto}}
+@media(max-width:860px){main{grid-template-columns:1fr;text-align:center;gap:10px}.sub{margin:0 auto}.soon,.links{justify-content:center}.art{order:-1}.art img{width:min(70%,280px)}header{justify-content:center}.prod{font-size:18px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 </head>
 <body>
 <div class="bg"></div>
 <div class="wrap">
-  <header class="in"><a href="/" aria-label="OnReport"><img src="logo.png" alt="OnReport"></a></header>
+  <header class="in"><a href="/" aria-label="OnReport"><img src="logo.png" alt="OnReport"></a><span class="vbar" aria-hidden="true"></span><span class="prod">Living Knowledge</span></header>
   <main>
     <section>
       <span class="chip in d1"><i></i> Coming Soon</span>
       <h1 class="in d2">Research Less.<span>Discover More.</span></h1>
-      <p class="sub in d3">We're building <b>the world's first Living Report platform</b>: reports that think, update, and evolve. Our website is on its way.</p>
+      <p class="sub in d3"><b>Living knowledge for research</b>, built to stay current. Our website is on its way.</p>
       <div class="soon in d3">
         <span class="badge">Launching soon</span>
         <span class="hint">Follow us to be the first to know.</span>
@@ -90,7 +92,7 @@ footer{padding:22px 0 28px;border-top:1px solid var(--line);display:flex;justify
     </section>
     <div class="art in d2"><img src="mark.png" alt="OnReport mark"></div>
   </main>
-  <footer><span>© 2026 OnReport. All rights reserved.</span><span>The World's First Living Report Platform</span></footer>
+  <footer><span>© 2026 OnReport. All rights reserved.</span><span>Living Knowledge for Research</span></footer>
 </div>
 </body>
 </html>
