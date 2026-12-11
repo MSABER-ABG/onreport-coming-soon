@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OnReport — Coming Soon</title>
+<meta name="description" content="OnReport, the world's first Living Report platform, is launching soon. Research less. Discover more.">
+<link rel="icon" type="image/svg+xml" href="mark.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#FFFFFF">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OnReport">
+<meta property="og:title" content="OnReport — Coming Soon">
+<meta property="og:description" content="The world's first Living Report platform is launching soon. Research less. Discover more.">
+<meta property="og:image" content="og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="OnReport — Coming Soon">
+<meta name="twitter:image" content="og-image.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--grad:linear-gradient(135deg,#2F6BFF 0%,#8B3DF0 60%,#FF3D7F 100%);--n:#0A3C92;--ink:#14213D;--muted:#5E6779;--line:#E7E9EE}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{font-family:Manrope,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:#FBFBFF;-webkit-font-smoothing:antialiased;line-height:1.5;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.bg{position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:radial-gradient(60% 55% at 85% 20%,rgba(139,61,240,.14),transparent 70%),radial-gradient(50% 50% at 10% 85%,rgba(47,107,255,.13),transparent 70%),radial-gradient(35% 35% at 70% 95%,rgba(255,61,127,.10),transparent 70%)}
+.wrap{position:relative;z-index:1;min-height:100%;display:flex;flex-direction:column;max-width:1200px;margin:0 auto;padding:0 28px}
+header{padding:28px 0}
+header img{height:44px;display:block}
+main{flex:1;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:40px;padding:20px 0 40px}
+.chip{display:inline-flex;align-items:center;gap:9px;padding:7px 16px 7px 12px;border-radius:999px;background:#fff;border:1px solid transparent;
+  background:linear-gradient(#fff,#fff) padding-box,var(--grad) border-box;font-size:13px;font-weight:700;color:var(--n);letter-spacing:.04em;text-transform:uppercase}
+.chip i{width:8px;height:8px;border-radius:50%;background:#02D841;box-shadow:0 0 0 4px rgba(2,216,65,.18);animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 8px rgba(2,216,65,.05)}}
+h1{font-size:clamp(44px,7vw,84px);line-height:1.02;font-weight:800;letter-spacing:-.035em;margin:22px 0 18px;color:#0E1B3D}
+h1 span{display:block;background:linear-gradient(90deg,#0A3C92,#2F6BFF 45%,#8B3DF0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{font-size:clamp(17px,2vw,21px);color:var(--muted);max-width:520px}
+.sub b{color:var(--ink)}
+.soon{margin-top:34px;display:flex;flex-wrap:wrap;align-items:center;gap:14px}
+.badge{display:inline-flex;align-items:center;gap:10px;height:54px;padding:0 28px;border-radius:999px;color:#fff;font-weight:800;font-size:18px;letter-spacing:.01em;background:var(--grad);box-shadow:0 14px 34px rgba(139,61,240,.30)}
+.hint{font-size:15px;color:var(--muted);font-weight:500}
+.follow{margin-top:44px}
+.follow p{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#8A92A3;margin-bottom:12px}
+.links{display:flex;flex-wrap:wrap;gap:12px}
+.soc{display:inline-flex;align-items:center;gap:10px;height:46px;padding:0 20px 0 16px;border-radius:999px;background:#fff;border:1px solid var(--line);font-weight:700;font-size:15px;box-shadow:0 1px 2px rgba(20,33,61,.04),0 6px 18px rgba(20,33,61,.05);transition:transform .25s,box-shadow .25s,border-color .25s}
+.soc:hover{transform:translateY(-3px);border-color:#C9D6EE;box-shadow:0 12px 28px rgba(20,33,61,.12)}
+.soc svg{width:20px;height:20px}
+.art{position:relative;display:grid;place-items:center}
+.art img{width:min(100%,460px);height:auto;position:relative;z-index:1;animation:float 9s ease-in-out infinite;filter:drop-shadow(0 30px 40px rgba(110,60,230,.28))}
+.art::before{content:"";position:absolute;width:78%;aspect-ratio:1;border-radius:50%;background:var(--grad);filter:blur(80px);opacity:.22}
+@keyframes float{50%{transform:translateY(-14px) rotate(2deg)}}
+footer{padding:22px 0 28px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px;color:#8A92A3}
+.in{animation:in .9s cubic-bezier(.22,1,.36,1) both}.d1{animation-delay:.1s}.d2{animation-delay:.2s}.d3{animation-delay:.3s}.d4{animation-delay:.4s}
+@keyframes in{from{opacity:0;transform:translateY(18px)}}
+@media(max-width:860px){main{grid-template-columns:1fr;text-align:center;gap:10px}.sub{margin:0 auto}.soon,.links{justify-content:center}.art{order:-1}.art img{width:min(70%,280px)}header{text-align:center}header img{margin:0 auto}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<div class="bg"></div>
+<div class="wrap">
+  <header class="in"><a href="/" aria-label="OnReport"><img src="logo.png" alt="OnReport"></a></header>
+  <main>
+    <section>
+      <span class="chip in d1"><i></i> Coming Soon</span>
+      <h1 class="in d2">Research Less.<span>Discover More.</span></h1>
+      <p class="sub in d3">We're building <b>the world's first Living Report platform</b>: reports that think, update, and evolve. Our website is on its way.</p>
+      <div class="soon in d3">
+        <span class="badge">Launching soon</span>
+        <span class="hint">Follow us to be the first to know.</span>
+      </div>
+      <div class="follow in d4">
+        <p>Follow &amp; contact OnReport</p>
+        <div class="links">
+          <a class="soc" href="https://www.linkedin.com/company/onreport/posts/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="#0A66C2"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+            LinkedIn</a>
+          <a class="soc" href="https://www.facebook.com/people/OnReport/61597481609032/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="#1877F2"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.69.24 2.69.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.88v2.26h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07z"/></svg>
+            Facebook</a>
+          <a class="soc" href="mailto:Contact@onreport.ai">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#0A3C92" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>
+            Contact@onreport.ai</a>
+        </div>
+      </div>
+    </section>
+    <div class="art in d2"><img src="mark.png" alt="OnReport mark"></div>
+  </main>
+  <footer><span>© 2026 OnReport. All rights reserved.</span><span>The World's First Living Report Platform</span></footer>
+</div>
+</body>
+</html>
